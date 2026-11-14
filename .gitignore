@@ -1,3 +1,4 @@
+# Boot.dev  Pokedex
 bootdev-pokedex/repl.log
 
 # Compiled binaries
@@ -16,3 +17,6 @@ codepath-ai110-module1/__pycache__/
 
 # Local Claude Code settings
 codepath-ai110-module1/.claude/settings.local.json
+
+# Boot.Dev K8s
+bootdev-k8s/synergychat/
