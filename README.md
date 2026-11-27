@@ -16,10 +16,10 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 | [`bootdev-ai-agent`](./bootdev-ai-agent) | CLI coding agent on the Gemini API: a tool-calling loop that lists, reads, writes and runs files inside a calculator project directory it cannot leave | Python, Gemini API |
 | [`bootdev-asteroids`](./bootdev-asteroids) | Playable Asteroids clone: thrust and rotate the ship, shoot asteroids that split, and the game ends when one hits you | Python, Pygame |
 | [`bootdev-bookbot`](./bootdev-bookbot) | Book text analyzer: word and character frequency | Python |
-| [`bootdev-docker`](./bootdev-docker) | Docker course work in five parts: bookbot in an image with Python built from source, a prebuilt Go server binary in a slim Debian image with its port set by env var, a Caddy round-robin load balancer, the same load balancer as a Compose stack with two Caddy servers behind a Caddy proxy, and Ghost on SQLite with a named volume | Docker, Docker Compose, Caddy, Go, Python, Ghost |
+| [`bootdev-docker`](./bootdev-docker) | Docker coursework: images for bookbot (Python built from source) and a Go server, plus Compose stacks for a Caddy load balancer and Ghost | Docker, Docker Compose, Caddy, Go, Python, Ghost |
 | [`bootdev-k8s`](./bootdev-k8s) | Kubernetes course manifests for a three-service crawler app: deployments, autoscalers, and Gateway API routing | Kubernetes |
 | [`bootdev-learn-aws-ch10-ecs`](./bootdev-learn-aws-ch10-ecs) | Python HTTP server that pulls a value from SSM Parameter Store, packaged for ECS | Python, Docker, AWS |
-| [`bootdev-learn-http-protocol-in-go`](./bootdev-learn-http-protocol-in-go) | HTTP built up from raw TCP and UDP: read a file in chunks, split a TCP stream into lines over a channel, send lines over UDP, parse an HTTP request line, headers, and a `Content-Length` body incrementally across reads, and serve connections from a concurrent accept loop, with tests | Go |
+| [`bootdev-learn-http-protocol-in-go`](./bootdev-learn-http-protocol-in-go) | HTTP from raw TCP and UDP: an incremental request parser (request line, headers, body) and a concurrent server, with tests | Go |
 | [`bootdev-learn-http-servers-in-go`](./bootdev-learn-http-servers-in-go) | Start of the Chirpy HTTP server: serves static files under `/app/` and a `/healthz` readiness endpoint | Go |
 | [`bootdev-megacorp`](./bootdev-megacorp) | Git 2 coursework: sample company data for branching, merge conflicts, reverts, and stashes | Git, Bash, CSV |
 | [`bootdev-pokedex`](./bootdev-pokedex) | Pokedex REPL over the PokeAPI: page through locations, explore them, catch and inspect Pokemon, with a TTL response cache | Go |
@@ -31,7 +31,7 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 | [`health`](./health) | Container health check configuration example | Docker, Nginx |
 | [`joke-dashboard`](./joke-dashboard) | Auto-refreshing dad joke dashboard fed by a public API | Bash, Docker Compose, Nginx |
 | [`kubecraft-mealie`](./kubecraft-mealie) | Recipe manager on Kubernetes with its own namespace, PVC, and LoadBalancer service | Kubernetes, Mealie |
-| [`learn-go-with-tests`](./learn-go-with-tests) | Test-first Go exercises: integers, iteration, arrays and slices, structs and interfaces, pointers and errors, maps, dependency injection, mocking, concurrency, select, reflection, sync, context, Roman numerals, and an SVG clock face | Go |
+| [`learn-go-with-tests`](./learn-go-with-tests) | Test-first Go exercises, from basic types and interfaces up to concurrency, reflection, and context | Go |
 | [`monitoring`](./monitoring) | LoadBalancer service exposing Grafana from the kube-prometheus-stack release | Kubernetes, Grafana, Prometheus |
 | [`myapp`](./myapp) | Minimal containerized app for testing | Bash, Docker |
 | [`status`](./status) | Static status page built with a multi-stage Docker build | Bash, Docker, Nginx |
