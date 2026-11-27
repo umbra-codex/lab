@@ -17,8 +17,8 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 | [`bootdev-asteroids`](./bootdev-asteroids) | Playable Asteroids clone: thrust and rotate the ship, shoot asteroids that split, and the game ends when one hits you | Python, Pygame |
 | [`bootdev-bookbot`](./bootdev-bookbot) | Book text analyzer: word and character frequency | Python |
 | [`bootdev-docker`](./bootdev-docker) | Docker coursework: images for bookbot (Python built from source) and a Go server, plus Compose stacks for a Caddy load balancer and Ghost | Docker, Docker Compose, Caddy, Go, Python, Ghost |
-| [`bootdev-k8s`](./bootdev-k8s) | Kubernetes course manifests for a three-service crawler app: deployments, autoscalers, and Gateway API routing | Kubernetes |
-| [`bootdev-learn-aws-ch10-ecs`](./bootdev-learn-aws-ch10-ecs) | Python HTTP server that pulls a value from SSM Parameter Store, packaged for ECS | Python, Docker, AWS |
+| [`bootdev-k8s`](./bootdev-k8s) | Kubernetes course manifests for a three-service crawler app: deployments, configmaps, a PVC, autoscalers on two deployments, and Gateway API routing | Kubernetes |
+| [`bootdev-learn-aws-ch10-ecs`](./bootdev-learn-aws-ch10-ecs) | Python HTTP server that reads a value from SSM Parameter Store, built as a container image for ECS | Python, Docker, AWS |
 | [`bootdev-learn-http-protocol-in-go`](./bootdev-learn-http-protocol-in-go) | HTTP from raw TCP and UDP: an incremental request parser (request line, headers, body) and a concurrent server, with tests | Go |
 | [`bootdev-learn-http-servers-in-go`](./bootdev-learn-http-servers-in-go) | Start of the Chirpy HTTP server: serves static files under `/app/` and a `/healthz` readiness endpoint | Go |
 | [`bootdev-megacorp`](./bootdev-megacorp) | Git 2 coursework: sample company data for branching, merge conflicts, reverts, and stashes | Git, Bash, CSV |
@@ -29,10 +29,10 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 | [`go-custom-package`](./go-custom-package) | Three Go modules wired together, importing a local `mystrings` package through a `replace` directive | Go |
 | [`greeter`](./greeter) | Greeting service that reads its config from Docker environment variables | Bash, Docker |
 | [`health`](./health) | Container health check configuration example | Docker, Nginx |
-| [`joke-dashboard`](./joke-dashboard) | Auto-refreshing dad joke dashboard fed by a public API | Bash, Docker Compose, Nginx |
+| [`joke-dashboard`](./joke-dashboard) | Auto-refreshing dad joke page run as non-root containers that share a volume, with nginx serving it read-only | Bash, Docker Compose, Nginx |
 | [`kubecraft-mealie`](./kubecraft-mealie) | Recipe manager on Kubernetes with its own namespace, PVC, and LoadBalancer service | Kubernetes, Mealie |
 | [`learn-go-with-tests`](./learn-go-with-tests) | Test-first Go exercises, from basic types and interfaces up to concurrency, reflection, and context | Go |
-| [`monitoring`](./monitoring) | LoadBalancer service exposing Grafana from the kube-prometheus-stack release | Kubernetes, Grafana, Prometheus |
+| [`monitoring`](./monitoring) | LoadBalancer Service that exposes Grafana from a kube-prometheus-stack Helm release | Kubernetes, Grafana, Helm |
 | [`myapp`](./myapp) | Minimal containerized app for testing | Bash, Docker |
 | [`status`](./status) | Static status page built with a multi-stage Docker build | Bash, Docker, Nginx |
 | [`status-page`](./status-page) | Status page with styling, health checks, and OCI labels | Bash, Docker, Nginx |
@@ -45,10 +45,10 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 - **Shell and filesystem work**: navigating nested trees, searching text, running and signaling scripts
 - **Dotfile management**: shell config, editor setup, prompt customization
 - **Docker**: multi-stage builds, health checks, unprivileged users, OCI labels, environment variables
-- **Docker Compose**: multi-container applications with shared and named volumes, containers reaching each other by service name, and a load balancer inside the stack
+- **Docker Compose**: multi-container applications with shared and named volumes, containers reaching each other by service name, a load balancer inside the stack, an init container that sets volume ownership, startup order with `service_completed_successfully`, and non-root services
 - **Load balancing**: reverse proxy and round-robin configuration with Caddy
 - **Kubernetes**: deployments, services, configmaps, persistent volumes, horizontal pod autoscaling, Gateway API routing
-- **Observability**: Grafana and Prometheus on Kubernetes via kube-prometheus-stack
+- **Observability**: exposing Grafana from a kube-prometheus-stack release on Kubernetes
 - **AWS**: SSM Parameter Store, container images for ECS
 - **Go**: local module imports, a test-first pass through the language and its concurrency tools, a REPL CLI with an HTTP client and a mutex-guarded cache, a `net/http` server, TCP, UDP and HTTP request parsing (request line, headers, body) from raw streams, and a concurrent TCP server
 - **Python**: small applications (containerized or run locally), a Pygame game, and a Streamlit app debugged with AI assistance
