@@ -17,7 +17,7 @@ func TestRepeat(t *testing.T) {
 func ExampleRepeat() {
 	repeated := Repeat("7", 3)
 	fmt.Println(repeated)
-	// Output: "777"
+	// Output: 777
 }
 
 func BenchmarkRepeat(b *testing.B) {
