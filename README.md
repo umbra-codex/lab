@@ -19,6 +19,7 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 | [`bootdev-docker`](./bootdev-docker) | Docker coursework: images for bookbot (Python built from source) and a Go server, plus Compose stacks for a Caddy load balancer and Ghost | Docker, Docker Compose, Caddy, Go, Python, Ghost |
 | [`bootdev-k8s`](./bootdev-k8s) | Kubernetes course manifests for a three-service crawler app: deployments, configmaps, a PVC, autoscalers on two deployments, and Gateway API routing | Kubernetes |
 | [`bootdev-learn-aws-ch10-ecs`](./bootdev-learn-aws-ch10-ecs) | Python HTTP server that reads a value from SSM Parameter Store, built as a container image for ECS | Python, Docker, AWS |
+| [`bootdev-learn-cicd-in-go`](./bootdev-learn-cicd-in-go) | CI/CD coursework on the Notely notes app: GitHub Actions for tests, security and style checks, and a deploy to Cloud Run (workflows kept for reference) | Go, Docker, GitHub Actions, Cloud Run, Turso |
 | [`bootdev-learn-http-protocol-in-go`](./bootdev-learn-http-protocol-in-go) | HTTP from raw TCP and UDP: an incremental request parser (request line, headers, body) and a concurrent server, with tests | Go |
 | [`bootdev-learn-http-servers-in-go`](./bootdev-learn-http-servers-in-go) | Start of the Chirpy HTTP server: serves static files under `/app/` and a `/healthz` readiness endpoint | Go |
 | [`bootdev-megacorp`](./bootdev-megacorp) | Git 2 coursework: sample company data for branching, merge conflicts, reverts, and stashes | Git, Bash, CSV |
@@ -50,6 +51,8 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 - **Kubernetes**: deployments, services, configmaps, persistent volumes, horizontal pod autoscaling, Gateway API routing
 - **Observability**: exposing Grafana from a kube-prometheus-stack release on Kubernetes
 - **AWS**: SSM Parameter Store, container images for ECS
+- **CI/CD**: GitHub Actions workflows for tests, coverage, `gosec`, formatting and `staticcheck`, then image build, database migrations and deploy on push to `main`
+- **Google Cloud**: Artifact Registry, Cloud Build, Cloud Run, and keyless deploys through workload identity federation
 - **Go**: local module imports, a test-first pass through the language and its concurrency tools, a REPL CLI with an HTTP client and a mutex-guarded cache, a `net/http` server, TCP, UDP and HTTP request parsing (request line, headers, body) from raw streams, and a concurrent TCP server
 - **Python**: small applications (containerized or run locally), a Pygame game, and a Streamlit app debugged with AI assistance
 - **AI agents**: a Gemini tool-calling loop that reads, writes and runs files inside a working directory it cannot leave
