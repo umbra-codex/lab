@@ -36,7 +36,7 @@ func minuteHandPoint(t time.Time) Point {
 }
 
 func hoursInRadians(t time.Time) float64 {
-	return (minutesInRadians(t) / hoursInHalfClock) + (math.Pi / (6 / float64(t.Hour()%hoursInClock)))
+	return (minutesInRadians(t) / hoursInClock) + (math.Pi / (6 / float64(t.Hour()%hoursInClock)))
 }
 
 func hourHandPoint(t time.Time) Point {
