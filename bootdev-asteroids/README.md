@@ -19,7 +19,7 @@ The project uses pygame's sprite system as its backbone. Every object in the gam
 
 **Key pieces:**
 
-- `circle_shape.py` — base class with `collides_with()` using distance vs. combined radius
+- `circleshape.py` — base class with `collides_with()` using distance vs. combined radius
 - `player.py` — reads keyboard input each frame, handles rotation, movement, shooting, and a shoot cooldown timer
 - `asteroid.py` — moves each frame and splits into two smaller asteroids on hit, each inheriting velocity rotated ±20–50° and scaled up by 1.2x
 - `asteroid_field.py` — spawns asteroids at a set rate from random edges of the screen
