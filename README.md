@@ -22,6 +22,7 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 | [`bootdev-learn-cicd-in-go`](./bootdev-learn-cicd-in-go) | CI/CD coursework on the Notely notes app: GitHub Actions for tests, security and style checks, and a deploy to Cloud Run (workflows kept for reference) | Go, Docker, GitHub Actions, Cloud Run, Turso |
 | [`bootdev-learn-http-protocol-in-go`](./bootdev-learn-http-protocol-in-go) | HTTP from raw TCP and UDP: an incremental request parser (request line, headers, body) and a concurrent server, with tests | Go |
 | [`bootdev-learn-http-servers-in-go`](./bootdev-learn-http-servers-in-go) | Start of the Chirpy HTTP server: serves static files under `/app/` and a `/healthz` readiness endpoint | Go |
+| [`bootdev-learn-logging-&-observability-in-go`](./bootdev-learn-logging-&-observability-in-go) | Linko, a toy URL shortener used as the starter for the logging and telemetry course: login, shorten, redirect, stats and list endpoints, with graceful shutdown | Go |
 | [`bootdev-megacorp`](./bootdev-megacorp) | Git 2 coursework: sample company data for branching, merge conflicts, reverts, and stashes | Git, Bash, CSV |
 | [`bootdev-pokedex`](./bootdev-pokedex) | Pokedex REPL over the PokeAPI: page through locations, explore them, catch and inspect Pokemon, with a TTL response cache | Go |
 | [`bootdev-webflyx`](./bootdev-webflyx) | Sample movie catalog of titles, quotes, and a classics CSV | Markdown, CSV |
@@ -49,11 +50,11 @@ Boot.dev coursework and `codepath-` marks CodePath coursework.
 - **Docker Compose**: multi-container applications with shared and named volumes, containers reaching each other by service name, a load balancer inside the stack, an init container that sets volume ownership, startup order with `service_completed_successfully`, and non-root services
 - **Load balancing**: reverse proxy and round-robin configuration with Caddy
 - **Kubernetes**: deployments, services, configmaps, persistent volumes, horizontal pod autoscaling, Gateway API routing
-- **Observability**: exposing Grafana from a kube-prometheus-stack release on Kubernetes
+- **Observability**: exposing Grafana from a kube-prometheus-stack release on Kubernetes, and adding logging to a Go URL shortener
 - **AWS**: SSM Parameter Store, container images for ECS
 - **CI/CD**: GitHub Actions workflows for tests, coverage, `gosec`, formatting and `staticcheck`, then image build, database migrations and deploy on push to `main`
 - **Google Cloud**: Artifact Registry, Cloud Build, Cloud Run, and keyless deploys through workload identity federation
-- **Go**: local module imports, a test-first pass through the language and its concurrency tools, a REPL CLI with an HTTP client and a mutex-guarded cache, a `net/http` server, TCP, UDP and HTTP request parsing (request line, headers, body) from raw streams, and a concurrent TCP server
+- **Go**: local module imports, a test-first pass through the language and its concurrency tools, a REPL CLI with an HTTP client and a mutex-guarded cache, a `net/http` server, a URL shortener with auth middleware and graceful shutdown, TCP, UDP and HTTP request parsing (request line, headers, body) from raw streams, and a concurrent TCP server
 - **Python**: small applications (containerized or run locally), a Pygame game, and a Streamlit app debugged with AI assistance
 - **AI agents**: a Gemini tool-calling loop that reads, writes and runs files inside a working directory it cannot leave
 - **Git**: branching, merge conflict resolution, rebasing, reverts, stashing, history rewriting
