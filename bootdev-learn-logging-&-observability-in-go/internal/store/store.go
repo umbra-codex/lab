@@ -71,16 +71,15 @@ const maxURLs = 10
 func (s *Store) List(ctx context.Context) ([]ShortURL, error) {
 	ch := make(chan ShortURL)
 	go s.walk(ctx, ch)
-	var urls []ShortURL
+	urls := []ShortURL{}
 	var errs []error
 	for e := range ch {
 		if e.Err != nil {
 			errs = append(errs, e.Err)
 			continue
 		}
-		urls = append(urls, e)
-		if len(urls) >= maxURLs {
-			break
+		if len(urls) < maxURLs {
+			urls = append(urls, e)
 		}
 	}
 	return urls, errors.Join(errs...)
